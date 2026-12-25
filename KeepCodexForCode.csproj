@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.1.1</Version>
+    <RootNamespace>WorkspaceSplit</RootNamespace>
+    <Product>Keep Codex for Code</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <Authors>qmfvkn</Authors>
+    <DefaultItemExcludes>$(DefaultItemExcludes);tools/**;dist/**;test-results/**;docs/**</DefaultItemExcludes>
+    <Description>Hide ChatGPT chats and projects from the Codex sidebar on Windows.</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>WorkspaceSplit.ico</ApplicationIcon>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/src</PathMap>
+    <PublishSingleFile Condition="'$(RuntimeIdentifier)' != ''">true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile Condition="'$(SelfContained)' == 'true'">true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="WorkspaceSplit.ico"/></ItemGroup>
+</Project>

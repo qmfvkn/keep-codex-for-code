@@ -1,0 +1,21 @@
+Keep Codex for Code 1.1.1
+
+Hide ChatGPT chats and projects in the Codex sidebar while you work.
+Keep only Codex chats in Recents and local projects in Projects.
+The ChatGPT view stays the same. Pinned items may still appear in Codex.
+The tool leaves search and permissions alone and never deletes chats or projects.
+
+1. Sign in to ChatGPT for Windows and open Codex once.
+2. Extract the ZIP and run KeepCodexForCode.exe.
+3. Choose a language and turn on either or both filters. The previews use sample data.
+4. Save your work and fully quit the ChatGPT and Codex desktop apps, including any system tray instances.
+5. Select Apply, reopen ChatGPT and switch to Codex. You can close the tool.
+
+After switching accounts, select Reload. This discards unapplied changes.
+To bring back one category, turn off its filter and repeat steps 4 and 5.
+To return to your original settings, quit the desktop apps, select Restore and confirm.
+
+The standard Windows x64 build includes .NET. The lite build requires .NET 10 Desktop Runtime x64.
+Your language choice and per-account backups are kept in %LOCALAPPDATA%\CodexChatGPTWorkspaceSplit.
+Backups contain an account identifier. Keep them private.
+This independent tool is unaffiliated with OpenAI. App updates may affect compatibility.

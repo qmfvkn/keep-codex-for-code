@@ -1,0 +1,21 @@
+Keep Codex for Code 1.1.1
+
+在 Codex 中工作时，隐藏侧边栏中的 ChatGPT 对话和项目。
+你可以让“最近”列表仅显示 Codex 对话，让“项目”列表仅显示本地项目。
+ChatGPT 的界面保持不变。置顶项仍可能出现在 Codex 中。
+搜索和访问权限不受影响，对话和项目也不会被删除。
+
+1. 登录 Windows 版 ChatGPT，至少打开一次 Codex。
+2. 解压 ZIP 文件，运行 KeepCodexForCode.exe。
+3. 选择语言，按需开启一项或两项筛选。两个预览界面均使用示例数据。
+4. 保存工作，完全退出 ChatGPT 和 Codex 桌面应用，包括系统托盘中的实例。
+5. 点击“应用”，重新打开 ChatGPT 并切换到 Codex。此时可以关闭设置工具。
+
+切换账号后，请点击“重新读取”。尚未应用的选择会被重置。
+若只想重新显示一类内容，请关闭对应筛选，再重复第 4 和第 5 步。
+若要恢复首次修改前的设置，请退出桌面应用，点击“还原”并确认。
+
+Windows x64 标准版已包含 .NET，精简版需要 .NET 10 Desktop Runtime x64。
+语言偏好和各账号的筛选备份保存在 %LOCALAPPDATA%\CodexChatGPTWorkspaceSplit。
+备份中包含账号标识，请勿公开。
+本工具由第三方独立开发，与 OpenAI 无关联。应用更新后，兼容性可能发生变化。
