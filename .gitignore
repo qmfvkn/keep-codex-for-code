@@ -1,0 +1,9 @@
+bin/
+obj/
+/dist/
+/test-results/
+/.vs/
+*.user
+*.sqlite*
+*.bak
+*.pdb
